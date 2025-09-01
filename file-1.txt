@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+=======
+edit file 
+full name mahmoud
+>>>>>>> f027df5 (add new text)
